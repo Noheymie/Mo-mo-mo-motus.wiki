@@ -11,5 +11,7 @@
 * Diagramme de classe fait (?) -> travail sur les méthodes dont on a besoin.
 * Pendant les vacances : travail sur tirer un mot random d'un fichier texte et sur l'initialisation d'une grille selon la taille du mot à trouver.
 
+* Attention : historique correspond à l'historique depuis tout le début ! Nb de win, en cb d'essais en moyenne          != grille
+
 
 
